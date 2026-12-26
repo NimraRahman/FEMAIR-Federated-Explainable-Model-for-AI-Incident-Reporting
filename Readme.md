@@ -196,3 +196,7 @@ The project raises questions about how security analysis might be distributed ac
 **Current boundary:** the clients and security dataset are simulated; the secure-aggregation implementation is a research/teaching prototype, not a production cryptographic protocol. Secure aggregation is not differential privacy, and no differential-privacy guarantee is claimed. Any stronger privacy statement would require a specified threat model, collusion and dropout analysis, protocol validation and, for differential privacy, an implemented mechanism with valid privacy accounting.
 
 The broader research questions and the relationship between the separate projects are described in the [Evidence-Assured AI Cyber Defence research programme](https://github.com/NimraRahman/NimraRahman/tree/main/research-programme).
+
+## Reproducibility and validation
+
+See [REPRODUCIBILITY.md](REPRODUCIBILITY.md) for the documented Experiment A/B configurations, fixed-seed limitation, baseline and ablation requirements, federated client/dropout tests, privacy assumptions, overhead measurements and run-manifest specification.
