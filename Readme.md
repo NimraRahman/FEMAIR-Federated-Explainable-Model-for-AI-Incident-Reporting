@@ -200,3 +200,5 @@ The broader research questions and the relationship between the separate project
 ## Reproducibility and validation
 
 See [REPRODUCIBILITY.md](REPRODUCIBILITY.md) for the documented Experiment A/B configurations, fixed-seed limitation, baseline and ablation requirements, federated client/dropout tests, privacy assumptions, overhead measurements and run-manifest specification.
+
+Use the [run-manifest template](run-manifest.template.yaml) for each independent seed and federated configuration.
