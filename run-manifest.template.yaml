@@ -1,0 +1,64 @@
+schema_version: "1.0"
+project: "FEMAIR"
+experiment: "TODO: A | B | controlled ablation"
+code:
+  git_commit: "TODO"
+  script_path: "TODO"
+data:
+  type: "synthetic"
+  generator_commit: "TODO"
+  generation_seed: "TODO"
+  train_test_split_rule: "TODO"
+  split_manifest_sha256: "TODO"
+  label_generation_rule: "TODO"
+federation:
+  client_count: 4
+  samples_per_client: 500
+  client_partition_seed: "TODO"
+  client_class_distributions: {}
+  iid_or_non_iid: "TODO"
+  federated_rounds: "TODO"
+  local_epochs: "TODO"
+  participation_schedule: "TODO"
+model:
+  architecture: "TODO"
+  model_seed: "TODO"
+  optimizer: "TODO"
+  learning_rate: "TODO"
+  threshold_selection: "TODO"
+secure_aggregation:
+  enabled: "TODO"
+  protocol_description: "TODO"
+  pairwise_masking_details: "TODO"
+  secret_sharing_threshold: "TODO"
+  collusion_assumption: "TODO"
+  dropout_handling: "TODO"
+  malicious_client_model: "TODO"
+  arithmetic_verification: "TODO"
+  formal_security_proof_available: false
+privacy:
+  differential_privacy_implemented: false
+  epsilon: null
+  delta: null
+  accountant: null
+  privacy_claim: "Do not claim differential privacy unless implemented and accounted for"
+evaluation:
+  baselines: []
+  metrics: []
+  independent_run_seed: "TODO"
+  number_of_independent_runs: "TODO"
+  confidence_interval_method: "TODO"
+overhead:
+  bytes_per_client_per_round: "TODO"
+  client_runtime: "TODO"
+  server_runtime: "TODO"
+environment:
+  python: "TODO"
+  package_versions_or_freeze_sha256: "TODO"
+outputs:
+  metrics_files: []
+  verification_log: "TODO"
+  shap_outputs: []
+  output_manifest_sha256: "TODO"
+known_deviations_or_warnings:
+  - "TODO: document synthetic-data scope, A/B confounding or unsupported protocol conditions"
