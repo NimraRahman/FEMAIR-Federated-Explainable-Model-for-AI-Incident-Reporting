@@ -170,6 +170,16 @@ These interactions allow the model to learn more complex compromise patterns tha
 
 ---
 
+## Privacy and Security Considerations
+
+FEMAIR incorporates secure-aggregation mechanisms involving pairwise masking and additive secret sharing to support privacy-aware federated model aggregation. These mechanisms are intended to reduce the exposure of individual client updates to the aggregation server under the assumptions of the implemented protocol.
+
+The privacy properties depend on the protocol's threat model, participant-collusion assumptions, and client-dropout handling. Secure aggregation should not be interpreted as a guarantee of protection against malicious participants, model poisoning, or all forms of information leakage.
+
+FEMAIR does not claim differential privacy unless a differential-privacy mechanism and its associated privacy accounting are explicitly implemented and evaluated. The security assumptions, operational limitations, and communication overhead should be considered when interpreting its privacy properties.
+
+---
+
 ## Final Note
 
 This repository represents a **research prototype rather than a production security system**. Experimental results should be interpreted in the context of the synthetic dataset, simulated federated clients, simplified secure-aggregation protocol, selected model architecture, and configured experimental parameters.
