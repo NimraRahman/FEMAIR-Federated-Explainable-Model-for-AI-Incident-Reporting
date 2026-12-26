@@ -186,3 +186,13 @@ This repository represents a **research prototype rather than a production secur
 
 # IMPORTANT:
 This is a research/teaching implementation. It is NOT a production cryptographic protocol.
+
+## Relationship to the Evidence-Assured AI Cyber Defence Research Programme
+
+FEMAIR is a supporting prototype within my wider interest in **privacy-aware and explainable security analysis**. It explores federated learning, a simplified secure-aggregation implementation using pairwise masking and additive secret-sharing concepts, SHAP-based explanations and structured incident reporting.
+
+The project raises questions about how security analysis might be distributed across clients while limiting direct exposure of individual model updates. Its current synthetic-data experiments provide a prototype foundation, not evidence of real-world compromised-agent detection or a complete privacy guarantee.
+
+**Current boundary:** the clients and security dataset are simulated; the secure-aggregation implementation is a research/teaching prototype, not a production cryptographic protocol. Secure aggregation is not differential privacy, and no differential-privacy guarantee is claimed. Any stronger privacy statement would require a specified threat model, collusion and dropout analysis, protocol validation and, for differential privacy, an implemented mechanism with valid privacy accounting.
+
+The broader research questions and the relationship between the separate projects are described in the [Evidence-Assured AI Cyber Defence research programme](https://github.com/NimraRahman/NimraRahman/tree/main/research-programme).
