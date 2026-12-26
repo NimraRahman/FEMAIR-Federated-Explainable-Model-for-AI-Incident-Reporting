@@ -4,9 +4,7 @@ A research prototype that combines federated learning, secure aggregation, and e
 
 **Author:** Nimra Rahman
 
-**Research Connection:**  
-*Beyond Predictable Paths: Redefining AI Security Incident Reporting for Agents*  
-arXiv:2609.24515
+**Related literature (not authored by me):** *Beyond Predictable Paths: Redefining AI Security Incident Reporting for Agents*, arXiv:2609.24515.
 
 ## Overview
 
